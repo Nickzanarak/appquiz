@@ -23,7 +23,7 @@ const Quiz = () => {
     const nextQuestion = () => {
         setSelectChoice("");
 
-        if (current + 1 === QuestionsData.length) {
+        if (current  === QuestionsData.length -1) {
             setAppState("score");
         } else {
             setCurrent(current + 1);
